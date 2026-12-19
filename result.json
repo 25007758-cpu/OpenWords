@@ -1,0 +1,105 @@
+{
+  "summary": {
+    "files": 31,
+    "bytes": 208693,
+    "raw_matches": 8,
+    "candidates": 8,
+    "hit_files": 5,
+    "decisions": {
+      "discuss": 3,
+      "broaden": 4,
+      "retain": 1
+    },
+    "tests": 16
+  },
+  "items": [
+    {
+      "path": "data-hazards.md",
+      "line": 27,
+      "column": 116,
+      "phrase": "data scientists",
+      "context": "1. **Mitigate risks in your data science work:** we all (hopefully!) want our data science work to do good, but as data scientists we are often trained primarily in solving technical problems, rather than ethical ones. Data Hazards should help you to identify risks that you might not have considered and ways of mitigating those risks.",
+      "decision": "discuss",
+      "why": "原文描述某类培训经历。将职业名泛化可能把未经证实的训练背景套到更多人身上。建议先核对作者意图。",
+      "suggestion": "If your training focused on technical problems, Data Hazards can help you spot and reduce ethical risks you may have missed.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/data-hazards.md#L27"
+    },
+    {
+      "path": "data-hazards.md",
+      "line": 28,
+      "column": 69,
+      "phrase": "data scientists",
+      "context": "2. **Change research culture**: contribute to the wider adoption of data scientists considering the broader ethical implications of their work.",
+      "decision": "broaden",
+      "why": "推广伦理考量时可直接描述希望读者采取的行动。",
+      "suggestion": "Encourage everyone who works with data to consider the wider ethical effects of their work.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/data-hazards.md#L28"
+    },
+    {
+      "path": "ethical-research.md",
+      "line": 6,
+      "column": 1,
+      "phrase": "Data scientists",
+      "context": "Data scientists make data-driven decisions that require the collection of data and model building approaches that can have serious implications for health, security, politics, society and everything associated with them.",
+      "decision": "broaden",
+      "why": "开篇描述使用数据做决定的人，收集数据和建模的责任也可能落在其他岗位。",
+      "suggestion": "Collecting data, building models and using their results can affect people’s health, safety and political lives.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/ethical-research.md#L6"
+    },
+    {
+      "path": "ethical-research.md",
+      "line": 17,
+      "column": 84,
+      "phrase": "data scientist",
+      "context": "In this guide, we invite discussions and guidance on ethical considerations that a data scientist should keep in mind to ensure not only that their work maintains a high level of moral integrity, but also that their work is carried out at the highest scientific standards.",
+      "decision": "broaden",
+      "why": "说明面向哪些读者。直接提出伦理和科研质量两个目标。",
+      "suggestion": "This guide invites everyone who works with data to discuss how to meet both ethical and scientific standards.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/ethical-research.md#L17"
+    },
+    {
+      "path": "law-policy/law-policy-rights.md",
+      "line": 64,
+      "column": 50,
+      "phrase": "data scientists",
+      "context": "However, that does not mean that researchers and data scientists are exempt from thinking about the human rights impact of their work!",
+      "decision": "discuss",
+      "why": "与研究者并列，可能指特定群体。先核对章节对责任主体的界定，不泛化法律义务。",
+      "suggestion": "Does this passage address two specific professional groups or everyone involved in the work? Check the scope before revising.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/law-policy/law-policy-rights.md#L64"
+    },
+    {
+      "path": "law-policy/law-policy-rights.md",
+      "line": 75,
+      "column": 17,
+      "phrase": "data scientists",
+      "context": "Researchers and data scientists should, in general ensure that they:",
+      "decision": "discuss",
+      "why": "下接操作清单。与同页第 64 行一起确认适用范围，避免前后称呼不一致。",
+      "suggestion": "Keep the same audience as line 64. If both roles are intentional, retain them in the checklist introduction.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/law-policy/law-policy-rights.md#L75"
+    },
+    {
+      "path": "preclinical-research.md",
+      "line": 17,
+      "column": 60,
+      "phrase": "data scientists",
+      "context": "Many preclinical researchers do not think of themselves as data scientists.",
+      "decision": "retain",
+      "why": "讨论临床前研究者是否把自己视作数据科学家。职业认同正是论点。",
+      "suggestion": "Keep the occupation name. The sentence is about whether people identify with that title.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/preclinical-research.md#L17"
+    },
+    {
+      "path": "self-reflection.md",
+      "line": 33,
+      "column": 4,
+      "phrase": "data scientists",
+      "context": "As data scientists, we may not always see ourselves as people with much power.",
+      "decision": "broaden",
+      "why": "反思练习可以直接邀请读者思考自身影响力。",
+      "suggestion": "When we work with data, we may not notice how much influence we have.",
+      "source": "https://github.com/the-turing-way/the-turing-way/blob/c87d68e7b345958453d5752fa01740d7222a1fd4/book/website/ethical-research/self-reflection.md#L33"
+    }
+  ]
+}

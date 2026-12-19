@@ -1,0 +1,15 @@
+{
+  "source": "https://api.github.com/repos/the-turing-way/the-turing-way/issues/4735",
+  "retrieved_date_Asia_Shanghai": "2026-12-15",
+  "fields": "Selected public fields. Labels reduced to names. No personal identifiers retained.",
+  "state": "open",
+  "title": "[TO EDIT]: ethical-research: Replace data scientist with a more inclusive term",
+  "updated_at": "2026-12-01T20:15:04Z",
+  "closed_at": null,
+  "comments": 0,
+  "assignees": [],
+  "labels": [
+    "documentation",
+    "0-book-dash-nov26"
+  ]
+}

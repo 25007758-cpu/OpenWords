@@ -1,0 +1,198 @@
+{
+  "repository": "the-turing-way/the-turing-way",
+  "commit": "c87d68e7b345958453d5752fa01740d7222a1fd4",
+  "sources": [
+    {
+      "path": "LICENSE.md",
+      "blob": "6587dad897a5057647d1739369e44237c6b5cb54",
+      "sha256": "652c90a648afc5c6a9be4c4ce2d1fb81cd12c5046b38c18f603dc12b76b73643",
+      "size": 3804
+    },
+    {
+      "path": "book/website/ethical-research/activism.md",
+      "blob": "de59ac2ea3856a401b34debced5629cb1e7555ff",
+      "sha256": "2653305bf28302d9fb3345d0bf05e47ed736b7c378e245e430d43ea60a163949",
+      "size": 3074
+    },
+    {
+      "path": "book/website/ethical-research/activism/activism-case-study-google.md",
+      "blob": "4ba203058e3c259c2e487a2df7a15983a91f110f",
+      "sha256": "f7a1acdb9ef4e0dbd34cccb7c1b3bf12cae84a35540195340806b519a31c5482",
+      "size": 4695
+    },
+    {
+      "path": "book/website/ethical-research/activism/activism-env-impact.md",
+      "blob": "cfc2de8f9aca5026ce9353f4a060cadc58d95c11",
+      "sha256": "21a2820da178cfe6f26e80d1ea480807e7982b442957ddefb987160a44084da4",
+      "size": 14513
+    },
+    {
+      "path": "book/website/ethical-research/activism/activism-robodebt.md",
+      "blob": "04194ce6a8146738b5d03a00cf80421fc3446c2e",
+      "sha256": "794cb6dabde2524c305c02aeab0a889953cf55652ac52afd9ea902fbcef6c721",
+      "size": 2798
+    },
+    {
+      "path": "book/website/ethical-research/activism/activism-unionisation.md",
+      "blob": "39b50fea3e64adc6f7aca559676f4a85ac15872d",
+      "sha256": "ba0e18a2b989c75e81caab50d1a6d118cfed217a06a5091a3ee85b3d53bffa71",
+      "size": 19952
+    },
+    {
+      "path": "book/website/ethical-research/activism/activism-whistleblowing.md",
+      "blob": "4dee583bfd29d1cadeae64409f69f498af1494f9",
+      "sha256": "e4c8c4dbb17c271a0370cc9173c96fbc677b9470ca5c75ce2ca6c4d75ae1fb77",
+      "size": 3782
+    },
+    {
+      "path": "book/website/ethical-research/cultural-change.md",
+      "blob": "0ee38077f516e146454938f9efb66617c9ef290b",
+      "sha256": "96b5419fd693a45075b25bfa8ea910f53b1eda9b8bdff44e03626ab95e99d5c8",
+      "size": 6881
+    },
+    {
+      "path": "book/website/ethical-research/cultural-change/alt-models-discussion.md",
+      "blob": "7cb57711e810f957d3097b8b77b1aa7493218c80",
+      "sha256": "264686c1d2f00d7f5ff21d6f09a7b939a70d1115387a870d15ab924dc91c5bcf",
+      "size": 8084
+    },
+    {
+      "path": "book/website/ethical-research/cultural-change/cc-examples.md",
+      "blob": "bebe83d446cc82ab6e146fd10430b192e4753a91",
+      "sha256": "b1b3c021d319414c4c33871764e9223f81cc7e1672b869dab420960b11f44f44",
+      "size": 9290
+    },
+    {
+      "path": "book/website/ethical-research/data-feminism.md",
+      "blob": "de0ea7712ef1bbdfa53ba5acc686a8cde53f8188",
+      "sha256": "508ba1bf7c7e245df5d80f5424d314e5a23b69ee036d62e4e11b3293482a2716",
+      "size": 4090
+    },
+    {
+      "path": "book/website/ethical-research/data-feminism/data-feminism-power.md",
+      "blob": "e4d74064b6de637ff5b8d849a5078a7eef3f99c8",
+      "sha256": "5e8228ee68f81671f6049628dfdd0e66a1eccf837e97c5e83b3554c66b7c353d",
+      "size": 4662
+    },
+    {
+      "path": "book/website/ethical-research/data-hazards.md",
+      "blob": "b25a623df1eb6c879671c5e5bb8ddf500b00ddb5",
+      "sha256": "0df5e60b151ff5a09798f532b845875a5ef171091f21b51b002f899e33adfaf6",
+      "size": 1925
+    },
+    {
+      "path": "book/website/ethical-research/data-hazards/dh-case-study.md",
+      "blob": "f208510bc2304c9366d895ce31e3157f17b19b3d",
+      "sha256": "12a1d1172f420700a0eac33930b1945dde97c364ab600c3d9486d7df6eecaaf0",
+      "size": 22413
+    },
+    {
+      "path": "book/website/ethical-research/data-hazards/dh-how-to-use.md",
+      "blob": "a9cf8007d2769ec6fb6919f1abb7bb7952011fb4",
+      "sha256": "7ae0aa151d37df8193fc5915c4b824adde5a1fa289fa4e5179f45e7fe220aeef",
+      "size": 9330
+    },
+    {
+      "path": "book/website/ethical-research/data-hazards/dh-intro.md",
+      "blob": "26b7b91dce3d8020c1e1985e067938cc5dd10f6f",
+      "sha256": "92c3353c4b1ab2871df3f5d730b25eaad69a8455a8ca15cfa7ca7957de6cc2a3",
+      "size": 7384
+    },
+    {
+      "path": "book/website/ethical-research/ethical-research.md",
+      "blob": "5b551314d75ecad5ac21122d199bcd926728143d",
+      "sha256": "bf495f1e2af38a69edfbd4ae6662dd060ce9ef3e6ae86ab1a7c2a6169f284e0a",
+      "size": 1279
+    },
+    {
+      "path": "book/website/ethical-research/ethics-committees.md",
+      "blob": "36032fa0e455f9f38beee104b2bddea7593e9b98",
+      "sha256": "6f6a1ae41907a1bf383c10a94319b20125234f0bedc39ca0bc5146540b694ac1",
+      "size": 13864
+    },
+    {
+      "path": "book/website/ethical-research/ethics-intro.md",
+      "blob": "99a91d1d797bb6b5f6ac8dda1e29f9bf261a60dd",
+      "sha256": "c4be27c25af06414a16fc799559bfe4daa9f75b017127ab06ad48d5c1a3d373d",
+      "size": 13633
+    },
+    {
+      "path": "book/website/ethical-research/ethics-open-source-governance.md",
+      "blob": "dc76bfbdbce12e134ac43646a58d16743065b849",
+      "sha256": "304f6b0e1b3ecac0a0ef1bbdb25f2814113503fec90b17036949e5017c810082",
+      "size": 11671
+    },
+    {
+      "path": "book/website/ethical-research/internal-policy.md",
+      "blob": "77b2e4d80530db62dd41f818ec3057b95da7c7f2",
+      "sha256": "c3a75656ad154c548cb46e9610ba9277dcd58cbef9355f7557441a1d03545eea",
+      "size": 3715
+    },
+    {
+      "path": "book/website/ethical-research/law-policy.md",
+      "blob": "8076f2441e6ae58fac0968cf4ba77b38ec84df73",
+      "sha256": "ad57495895bc710ee67066bfcfe26e14517bfdc23ae6f355b8b67570c1b9c931",
+      "size": 2026
+    },
+    {
+      "path": "book/website/ethical-research/law-policy/law-policy-ethics.md",
+      "blob": "a5c78f95d5c6bc50dec7a32eb0b004fc5ab17353",
+      "sha256": "a66fd465c34d981de1483eb217f4febd8ea76f1c5831481df1a36d0e17b5c5f4",
+      "size": 9655
+    },
+    {
+      "path": "book/website/ethical-research/law-policy/law-policy-resources.md",
+      "blob": "81db2b415fcb6b9f430aa37b49d97da733024f44",
+      "sha256": "1a445cbea8b2a679713b21ec01b8856e37944c779aef147634a81948c0f1a852",
+      "size": 1981
+    },
+    {
+      "path": "book/website/ethical-research/law-policy/law-policy-rights.md",
+      "blob": "774502b4101b850a70416699c117c1eb9b99af39",
+      "sha256": "9c629fb59fdaf93f5f7a06b37ba68b08bf0447214e03f305a5e706ffb1315399",
+      "size": 7219
+    },
+    {
+      "path": "book/website/ethical-research/preclinical-research.md",
+      "blob": "2c7eda200823ad96ea15d36a3e4d9a54502559fb",
+      "sha256": "2d08bebe673c4a0ed7be0b7cecc1916476e9396fcc844d067686976dcb780175",
+      "size": 2861
+    },
+    {
+      "path": "book/website/ethical-research/self-reflection.md",
+      "blob": "f941cc3eb059011117885e1db1c0edb2b5bfc397",
+      "sha256": "472f9f417be2922aa4b5e1de38ac3d369f1218218df3806583ae17511d608429",
+      "size": 3421
+    },
+    {
+      "path": "book/website/ethical-research/self-reflection/sr-positionality.md",
+      "blob": "eb2058929a54c26452501c8a635415480e423e43",
+      "sha256": "e1f6a0b3031d478d68849eda0825f465c276f5236a0c06fdb5fb518d3860c4f4",
+      "size": 3618
+    },
+    {
+      "path": "book/website/ethical-research/self-reflection/sr-power.md",
+      "blob": "4bae5745dec05b790639dc8f6034a5d480127620",
+      "sha256": "2a25de6a49a067f62071ce5c01b5180bb493baffbf2cef5bf2c4c300a617b21a",
+      "size": 3443
+    },
+    {
+      "path": "book/website/ethical-research/self-reflection/sr-prompts.md",
+      "blob": "16b50698796e215e0e8889eef6251e2b5d8e5f58",
+      "sha256": "0e6806d7bb915310b655bb63b3087b0d3461d593ee6ce41e2a2120eeabcd45be",
+      "size": 2740
+    },
+    {
+      "path": "book/website/ethical-research/self-reflection/sr-resources.md",
+      "blob": "ad3ca504e04aa71b9eca284c2d0b3d82268fafc0",
+      "sha256": "ac23ce8080ecf2168451b1c7ecfd585f79e61a3c3101b272912b93b2f5714bbe",
+      "size": 2401
+    },
+    {
+      "path": "book/website/ethical-research/social-data.md",
+      "blob": "cc501f83d8d93b5aefd01dcea9fdf3b330e99dff",
+      "sha256": "86086b1c5507b217b4a087de4815211ce041875c811d869658b4d65f410e94d3",
+      "size": 2293
+    }
+  ]
+}
